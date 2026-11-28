@@ -5,5 +5,7 @@ also the real messageX that i made from google site is real but this messageX ve
 # Version v1.2.9
 there would be the apk but still get notified when theres the update of MessageX app
 # Whats New
-# Calling
-# Version v1.2.9
+-Calling
+-Version v1.2.9
+# Website
+https://brolkao.github.io/brolkao.github.io.MessageX
